@@ -14,7 +14,7 @@ const UploadImage = () => {
     if (!file) return;
 
     const reader = new FileReader(file)
-    reader.onloadend = () =>{
+    reader.onloadend = () => {
         localStorage.setItem("myImage" , reader.result)
         setImage(reader.result)
 

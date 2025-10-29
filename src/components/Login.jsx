@@ -13,7 +13,7 @@ const Login = () => {
   };
     const navigate = useNavigate()
     const handelDash = () =>{
-        navigate("/dashboard")
+        // navigate("/dashboard")
         if (users.name === "" || users.age ===""
           ||users.email === "" || users.password ===""
           ||!users.track || !users.gender
